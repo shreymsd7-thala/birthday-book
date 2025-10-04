@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h2>🎉 Enter details 🎉</h2>
+  <input type="text" id="name" placeholder="Enter your name">
+  <input type="number" id="age" placeholder="Enter your age">
+  <button onclick="startCountdown()">Start</button>
+  <div id="countdownArea"></div>
+  <div id="message"></div>
+  <div class="gift" id="giftArea">
+    <p>🎁 Do you want a gift from me? What is that?</p>
+    <input type="text" id="giftAnswer" placeholder="Type your wish">
+    <button onclick="showGift()">Submit</button>
+  </div>
+</div>
+
+<!-- Sounds -->
+<audio id="popSound" src="sounds/pop.mp3"></audio>
+<audio id="fireworkSound" src="sounds/firework.mp3"></audio>
+<audio id="confettiSound" src="sounds/confetti.mp3"></audio>
+<audio id="birthdaySong" src="sounds/birthday_song.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+

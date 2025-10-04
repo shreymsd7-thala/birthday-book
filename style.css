@@ -1,0 +1,25 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.container { width: 90%; max-width: 650px; position: relative; }
+input, button { padding: 10px; margin: 10px; border: none; border-radius: 10px; font-size: 1rem; }
+button { background: #ff4081; color: white; cursor: pointer; transition: 0.3s; }
+button:hover { background: #e91e63; }
+.countdown { font-size: 5rem; font-weight: bold; animation:fadeInOut 0.8s ease forwards; text-shadow: 0 0 20px #fff, 0 0 30px #ff4081, 0 0 40px #ff4081; }
+@keyframes fadeInOut {
+  0% { opacity:0; transform:scale(0.5); }
+  50% { opacity:1; transform:scale(1.3); }
+  100% { opacity:0; transform:scale(0.5); }
+}
+.gift { margin-top:20px; display:none; }
